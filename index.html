@@ -65,143 +65,163 @@
 <div class="count-bar" id="count-bar"></div>
 <div class="news-grid" id="grid"></div>
 <script>
+// DADOS — substitua este array com as notícias selecionadas (já filtradas por recência ≤ 60 dias, + até 3 itens period:'context')
 const news = [
  {
-  "cat": "event",
-  "date": "2026-10-27",
+  "cat": "reg",
+  "date": "2026-11-09",
   "period": "week",
   "pt": {
-   "title": "12ª Semana Tecnológica SENAI-ABRAVA destaca sustentabilidade, IA e qualificação",
-   "body": "A ABRAVA divulgou o balanço da 12ª Semana Tecnológica de Refrigeração e Climatização, realizada de 21 a 24 de outubro em parceria com o SENAI-SP, com foco em AVACR sustentável na era da inteligência artificial e em qualificação profissional."
+   "title": "MOP38: Protocolo de Montreal aprova US$ 695 mi para o Fundo Multilateral 2027–2029",
+   "body": "Reunião em Kigali (encerrada em 7/11) acordou US$ 695 milhões em novas contribuições e US$ 335 milhões em saldo transferido para apoiar a redução de HFCs em países em desenvolvimento, incluindo a América Latina. Ficaram sem acordo temas como sistemas de licenciamento e financiamento de estações de monitoramento. MOP39 será em Nairóbi, em outubro de 2027."
   },
   "en": {
-   "title": "12th SENAI-ABRAVA Tech Week highlights sustainability, AI and training",
-   "body": "ABRAVA published the recap of the 12th Refrigeration and Air Conditioning Technology Week, held October 21–24 with SENAI-SP, focused on sustainable HVAC-R in the age of AI and on professional training."
+   "title": "MOP38: Montreal Protocol agrees US$695M for the 2027–2029 Multilateral Fund",
+   "body": "The Kigali meeting (ended Nov 7) agreed US$695 million in new contributions plus US$335 million carried over to support HFC phase-down in developing countries, including Latin America. Licensing systems and monitoring-station funding were left unresolved. MOP39 will be held in Nairobi in October 2027."
   },
   "es": {
-   "title": "12ª Semana Tecnológica SENAI-ABRAVA destaca sostenibilidad, IA y capacitación",
-   "body": "ABRAVA publicó el balance de la 12ª Semana Tecnológica de Refrigeración y Climatización, realizada del 21 al 24 de octubre junto con SENAI-SP, con foco en AVACR sostenible en la era de la IA y en capacitación profesional."
+   "title": "MOP38: Protocolo de Montreal acuerda US$ 695 M para el Fondo Multilateral 2027–2029",
+   "body": "La reunión de Kigali (concluida el 7/11) acordó US$ 695 millones en nuevas contribuciones y US$ 335 millones de saldo trasladado para apoyar la reducción de HFC en países en desarrollo, incluida América Latina. Quedaron sin acuerdo los sistemas de licencias y la financiación de estaciones de monitoreo. La MOP39 será en Nairobi en octubre de 2027."
   },
-  "source": "ABRAVA",
-  "url": "https://abrava.com.br/12a-semana-tecnologica-senai-abrava-destacou-sustentabilidade-inteligencia-artificial-e-qualificacao-profissional-no-setor-avacr/"
+  "source": "New Times (Rwanda)",
+  "url": "https://www.newtimes.co.rw/article/40331/news/rwanda/fund-for-ending-harmful-gases-replenished-with-695m-at-kigali-meeting/amp"
+ },
+ {
+  "cat": "reg",
+  "date": "2026-11-14",
+  "period": "week",
+  "pt": {
+   "title": "Parceiros globais pedem acelerar a Emenda de Kigali antes da COP31",
+   "body": "Em 9/11, durante a MOP38, ministros e indústria defenderam ratificação universal, implementação mais rápida e medidas de ciclo de vida de refrigerantes (prevenção de vazamentos, limite a cilindros descartáveis, recuperação e destruição). 176 das 198 Partes já ratificaram a emenda."
+  },
+  "en": {
+   "title": "Global partners call to speed up Kigali Amendment ahead of COP31",
+   "body": "On Nov 9, at MOP38, ministers and industry urged universal ratification, faster implementation and refrigerant lifecycle measures (leak prevention, limits on disposable cylinders, recovery and destruction). 176 of 198 Parties have ratified the amendment."
+  },
+  "es": {
+   "title": "Socios globales piden acelerar la Enmienda de Kigali antes de la COP31",
+   "body": "El 9/11, durante la MOP38, ministros e industria defendieron la ratificación universal, una implementación más rápida y medidas de ciclo de vida de refrigerantes (prevención de fugas, límites a cilindros desechables, recuperación y destrucción). 176 de las 198 Partes ya ratificaron la enmienda."
+  },
+  "source": "Refindustry",
+  "url": "https://refindustry.com/es/news/socios-globales-piden-acelerar-la-enmienda-de-kigali-antes-de-la-cop31/"
+ },
+ {
+  "cat": "reg",
+  "date": "2026-11-14",
+  "period": "week",
+  "pt": {
+   "title": "Venezuela amplia capacitação e recuperação de refrigerantes sob Kigali",
+   "body": "Em 2025, 153 técnicos foram credenciados e 526 participaram de atividades técnicas. O centro nacional de regeneração coletou 1.260 kg de refrigerantes fluorados para regeneração e 340 kg para destruição; avança um centro em Zulia."
+  },
+  "en": {
+   "title": "Venezuela expands technician training and refrigerant recovery under Kigali",
+   "body": "In 2025, 153 technicians were accredited and 526 took part in technical activities. The national reclamation centre collected 1,260 kg of fluorinated refrigerants for reclamation and 340 kg for destruction; a Zulia centre is advancing."
+  },
+  "es": {
+   "title": "Venezuela amplía capacitación y recuperación de refrigerantes bajo Kigali",
+   "body": "En 2025 se acreditaron 153 técnicos y 526 participaron en actividades técnicas. El centro nacional de regeneración recolectó 1.260 kg de refrigerantes fluorados para regeneración y 340 kg para destrucción; avanza un centro en Zulia."
+  },
+  "source": "Refindustry",
+  "url": "https://refindustry.com/es/news/unep-destaca-avances-de-la-enmienda-de-kigali-en-nigeria-y-venezuela/"
+ },
+ {
+  "cat": "reg",
+  "date": "2026-11-07",
+  "period": "month",
+  "pt": {
+   "title": "Trinidad e Tobago avança nos controles de HFC de Kigali",
+   "body": "Licenciamento, cotas, treinamento técnico e gestão de refrigerantes sustentam a implementação da emenda no Caribe."
+  },
+  "en": {
+   "title": "Trinidad and Tobago advances Kigali HFC controls",
+   "body": "Licensing, quotas, technical training and refrigerant management support implementation of the amendment in the Caribbean."
+  },
+  "es": {
+   "title": "Trinidad y Tobago avanza en los controles de HFC de Kigali",
+   "body": "Licencias, cuotas, capacitación técnica y gestión de refrigerantes sustentan la implementación de la enmienda en el Caribe."
+  },
+  "source": "Refindustry",
+  "url": "https://refindustry.com/es/news/trinidad-y-tobago-y-uganda-avanzan-en-los-controles-de-hfc-de-kigali/"
+ },
+ {
+  "cat": "reg",
+  "date": "2026-11-04",
+  "period": "month",
+  "pt": {
+   "title": "Tarifaço EUA: Brasil espera proposta americana em 1–2 semanas",
+   "body": "Segundo o ministro Márcio Elias Rosa, os EUA devem indicar setores com possível redução das tarifas de até 37,5% (25% + 12,5%) em vigor desde julho; o Brasil questiona o caso na OMC. De jan–set/2026, exportações do Brasil para os EUA caíram 6,5% (US$ 27,46 bi) e importações 7,1%. Para HVAC-R, o efeito é indireto (insumos, câmbio, custo de componentes). Sem efeito direto sobre o NCM 8414.30.19."
+  },
+  "en": {
+   "title": "US tariffs: Brazil expects a US proposal within 1–2 weeks",
+   "body": "Minister Márcio Elias Rosa said the US should outline sectors for possible cuts to the up-to-37.5% tariffs (25% + 12.5%) in force since July; Brazil has taken the case to the WTO. Jan–Sep 2026 Brazilian exports to the US fell 6.5% (US$27.46B) and imports 7.1%. Impact on HVAC-R is indirect (inputs, FX, component costs). No direct effect on NCM 8414.30.19."
+  },
+  "es": {
+   "title": "Aranceles EE. UU.: Brasil espera propuesta estadounidense en 1–2 semanas",
+   "body": "El ministro Márcio Elias Rosa dijo que EE. UU. indicaría sectores con posible reducción de los aranceles de hasta 37,5% (25% + 12,5%) vigentes desde julio; Brasil llevó el caso a la OMC. En ene–sep 2026 las exportaciones brasileñas a EE. UU. cayeron 6,5% (US$ 27,46 mil M) y las importaciones 7,1%. Para HVAC-R el impacto es indirecto (insumos, tipo de cambio, costo de componentes). Sin efecto directo sobre el NCM 8414.30.19."
+  },
+  "source": "Mercado&Consumo",
+  "url": "https://mercadoeconsumo.com.br/04/11/2026/economia/marcio-elias-governo-dos-eua-deve-encaminhar-proposta-sobre-tarifas-ate-a-proxima-semana/?noamp=mobile"
  },
  {
   "cat": "market",
-  "date": "2026-10-21",
+  "date": "2026-11-06",
   "period": "month",
   "pt": {
-   "title": "ABRAVA divulga Boletim Econômico Termômetro AVACR de outubro/26",
-   "body": "O Departamento de Economia e Estatística da ABRAVA publicou a nova edição do Termômetro AVACR (acesso completo restrito a associados). Contexto: em abril, o índice de confiança do setor caiu a 47,7 pontos no 1º tri/26, com custos de insumos +16,7% a/a; a ABRAVA projeta faturamento de R$ 55,6 bi em 2026. Conteúdo detalhado do boletim de outubro não foi verificado."
+   "title": "CNI: Radar Geopolítico lista riscos de tarifas dos EUA, China e insumos importados até 2027",
+   "body": "Relatório com 17 riscos e oportunidades cita tarifas adicionais de até 37,5%, excesso de capacidade chinesa (aço e manufaturados), frete marítimo mais caro por conflitos no Oriente Médio e dependência chinesa de ímãs permanentes (motores elétricos) e semicondutores — pontos sensíveis para a cadeia de climatização."
   },
   "en": {
-   "title": "ABRAVA releases October 2026 AVACR Thermometer economic bulletin",
-   "body": "ABRAVA's economics department published the new AVACR Thermometer edition (full access restricted to members). Context: in April the sector confidence index fell to 47.7 in Q1 2026, with input costs up 16.7% y/y; ABRAVA projects R$55.6 bn revenue in 2026. The October bulletin's detailed content was not verified."
+   "title": "CNI geopolitical radar flags US tariffs, China and imported inputs as risks through 2027",
+   "body": "The report lists 17 risks and opportunities: additional tariffs up to 37.5%, Chinese overcapacity in steel and manufactures, higher ocean freight from Middle East conflicts, and Chinese dependence for permanent magnets (electric motors) and semiconductors — sensitive points for the HVAC chain."
   },
   "es": {
-   "title": "ABRAVA publica el Boletín Económico Termómetro AVACR de octubre/26",
-   "body": "El Departamento de Economía y Estadística de ABRAVA publicó la nueva edición del Termómetro AVACR (acceso completo restringido a asociados). Contexto: en abril el índice de confianza del sector cayó a 47,7 en el 1T26, con costos de insumos +16,7% interanual; ABRAVA proyecta ingresos de R$55,6 mil millones en 2026. El contenido detallado del boletín de octubre no fue verificado."
+   "title": "CNI: Radar Geopolítico señala aranceles de EE. UU., China e insumos importados como riesgos hasta 2027",
+   "body": "El informe enumera 17 riesgos y oportunidades: aranceles adicionales de hasta 37,5%, exceso de capacidad china (acero y manufacturas), mayor flete marítimo por conflictos en Oriente Medio y dependencia china de imanes permanentes (motores eléctricos) y semiconductores — puntos sensibles para la cadena de climatización."
   },
-  "source": "ABRAVA",
-  "url": "https://abrava.com.br/dee-abrava-divulga-boletim-economico-termometro-avacr-outubro-26/"
- },
- {
-  "cat": "brand",
-  "date": "2026-10-08",
-  "period": "month",
-  "pt": {
-   "title": "LG reforça liderança em ar condicionado na América Latina na Febrava Rio",
-   "body": "A LG diz ser a marca nº 1 de ar condicionado na América Latina há 11 anos consecutivos (Euromonitor, 2015–2025). Na Febrava Rio (6–8/10) apresentou a linha DUAL Inverter AI e, no comercial, Light CAC, Multi V S (VRF) e Round Cassette, além do RoadShow LG 2026 com treinamento de instaladores em mais de 20 cidades."
-  },
-  "en": {
-   "title": "LG reinforces air conditioning leadership in Latin America at Febrava Rio",
-   "body": "LG says it has been the No. 1 air conditioner brand in Latin America for 11 straight years (Euromonitor, 2015–2025). At Febrava Rio (Oct 6–8) it showed the DUAL Inverter AI line and, in commercial, Light CAC, Multi V S (VRF) and Round Cassette, plus its RoadShow LG 2026 installer training across 20+ Brazilian cities."
-  },
-  "es": {
-   "title": "LG refuerza su liderazgo en aire acondicionado en Latinoamérica en Febrava Rio",
-   "body": "LG afirma ser la marca nº 1 de aire acondicionado en Latinoamérica por 11 años consecutivos (Euromonitor, 2015–2025). En Febrava Rio (6–8/10) presentó la línea DUAL Inverter AI y, en comercial, Light CAC, Multi V S (VRF) y Round Cassette, además del RoadShow LG 2026 con capacitación de instaladores en más de 20 ciudades."
-  },
-  "source": "PR Newswire Brasil",
-  "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/lg-reforca-pioneirismo-em-climatizacao-e-apresenta-solucoes-inteligentes-na-febrava-rio-2026-302902564.html"
- },
- {
-  "cat": "brand",
-  "date": "2026-10-07",
-  "period": "month",
-  "pt": {
-   "title": "TCL lança Cassete 1 Via AI e VoxIN AI na Febrava Rio",
-   "body": "A TCL apresentou o Cassete 1 Via AI (apenas 130 mm de altura, controle por voz offline) e o split residencial VoxIN AI, além de Multi-Split Inverter e VRF TMV, no estande F04 com o conceito \"Arquitetura do Ar\"."
-  },
-  "en": {
-   "title": "TCL launches Cassete 1 Via AI and VoxIN AI at Febrava Rio",
-   "body": "TCL unveiled the Cassete 1 Via AI (just 130 mm tall, offline voice control) and the VoxIN AI residential split, plus Multi-Split Inverter and TMV VRF, at booth F04 under an \"Air Architecture\" concept."
-  },
-  "es": {
-   "title": "TCL lanza Cassete 1 Via AI y VoxIN AI en Febrava Rio",
-   "body": "TCL presentó el Cassete 1 Via AI (solo 130 mm de altura, control por voz sin internet) y el split residencial VoxIN AI, además de Multi-Split Inverter y VRF TMV, en el stand F04 con el concepto \"Arquitectura del Aire\"."
-  },
-  "source": "PR Newswire Brasil",
-  "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/tcl-participa-da-febrava-rio-2026-com-experiencia-imersiva-e-lancamentos-de-solucoes-inteligentes-de-climatizacao-302901530.html"
- },
- {
-  "cat": "brand",
-  "date": "2026-10-07",
-  "period": "month",
-  "pt": {
-   "title": "Philco apresenta nova linha de ar condicionado inverter com Wi-Fi",
-   "body": "Na Febrava Rio, a Philco mostrou split Eco Inverter de 9.000 a 36.000 BTU com serpentina de cobre, Wi-Fi e garantia de 10 anos no compressor (2 anos na unidade), além de jantar de lançamento para 150 instaladores."
-  },
-  "en": {
-   "title": "Philco presents new inverter air conditioner line with Wi-Fi",
-   "body": "At Febrava Rio, Philco showed Eco Inverter splits from 9,000 to 36,000 BTU with copper coils, Wi-Fi and a 10-year compressor warranty (2 years on the unit), plus a launch dinner for 150 installers."
-  },
-  "es": {
-   "title": "Philco presenta nueva línea de aire acondicionado inverter con Wi-Fi",
-   "body": "En Febrava Rio, Philco mostró splits Eco Inverter de 9.000 a 36.000 BTU con serpentín de cobre, Wi-Fi y garantía de 10 años en el compresor (2 años en la unidad), además de una cena de lanzamiento para 150 instaladores."
-  },
-  "source": "Revista do Frio",
-  "url": "https://revistadofrio.com.br/philco-linha-ar-condicionado-febrava-rio-2026/"
+  "source": "Brasil 61",
+  "url": "https://brasil61.com/n/radar-geopolitico-da-industria-tarifas-dos-eua-e-concorrencia-chinesa-estao-entre-os-desafios-do-setor-ate-2027-pind264838.amp"
  },
  {
   "cat": "event",
-  "date": "2026-09-30",
-  "period": "lastmonth",
+  "date": "2026-10-18",
+  "period": "month",
   "pt": {
-   "title": "Febrava Rio estreia (6–8/10) com foco em IA, automação e eficiência energética",
-   "body": "Primeira edição carioca da Febrava, organizada pela RX no Riocentro: mais de 100 marcas e 10 mil visitantes esperados, com ECOA, ENPC 2026 e Encontro Nacional de Mulheres do setor. A ABRAVA estima o setor em R$ 55,62 bi em 2026 (R$ 50,15 bi em 2025)."
+   "title": "AHRI promove certificação a engenheiros HVACR na América Latina",
+   "body": "No painel 'AHRI Talks LATAM' (30/9, AHR Expo México, Guadalajara), a entidade recomendou especificar equipamentos certificados em aplicações críticas (data centers, hospitais, salas limpas) e apresentar custo total de operação, com ROI de 5 anos."
   },
   "en": {
-   "title": "Febrava Rio debuts (Oct 6–8) focused on AI, automation and energy efficiency",
-   "body": "First Rio edition of Febrava, organized by RX at Riocentro: 100+ brands and 10,000 visitors expected, with ECOA, ENPC 2026 and the national women's meeting. ABRAVA estimates the sector at R$55.62 bn in 2026 (R$50.15 bn in 2025)."
+   "title": "AHRI promotes certification to HVACR engineers in Latin America",
+   "body": "At the 'AHRI Talks LATAM' panel (Sep 30, AHR Expo Mexico, Guadalajara), the association recommended specifying certified equipment for critical applications (data centers, hospitals, cleanrooms) and presenting total operating cost with a 5-year ROI."
   },
   "es": {
-   "title": "Febrava Rio debuta (6–8/10) con foco en IA, automatización y eficiencia energética",
-   "body": "Primera edición carioca de Febrava, organizada por RX en Riocentro: más de 100 marcas y 10 mil visitantes esperados, con ECOA, ENPC 2026 y el encuentro nacional de mujeres del sector. ABRAVA estima el sector en R$55,62 mil millones en 2026 (R$50,15 mil millones en 2025)."
+   "title": "AHRI destaca la certificación para ingenieros HVACR en Latinoamérica",
+   "body": "En el panel 'AHRI Talks LATAM' (30/9, AHR Expo México, Guadalajara), la entidad recomendó especificar equipos certificados en aplicaciones críticas (centros de datos, hospitales, salas limpias) y presentar el costo total de operación con ROI a 5 años."
   },
-  "source": "Revista do Frio",
-  "url": "https://revistadofrio.com.br/febrava-rio-2026-inovacao-eficiencia-energetica-hvac-r/"
+  "source": "Refindustry",
+  "url": "https://refindustry.com/es/news/ahri-destaca-las-ventajas-de-la-certificacion-para-ingenieros-hvacr-en-latinoamerica/"
  },
  {
-  "cat": "brand",
-  "date": "2026-09-08",
+  "cat": "event",
+  "date": "2026-09-23",
   "period": "lastmonth",
   "pt": {
-   "title": "Gree, Johnson Controls, Elgin e Armacell preparam lançamentos para a Febrava Rio",
-   "body": "Prévia da feira: Gree com G-Diamond Auto Inverter e cassete 1 via; Johnson Controls com bomba de calor ar-água York e Metasys 16.0; Elgin com condensadora vertical UV 18–44 HP; Friven com parceria Copeland para compressores; Armacell com isolamento ArmaFlex."
+   "title": "AHR Expo México 2026 (29–31/10): setor HVACR mexicano supera 183 bi de pesos",
+   "body": "Edição de 30 anos em Guadalajara com 440+ expositores. Setor cresce cerca de 7% a/a (meta de até 12% até 2030), exporta mais de US$ 10 bi em ar-condicionado e foca em data centers e refrigeração líquida."
   },
   "en": {
-   "title": "Gree, Johnson Controls, Elgin and Armacell prepare launches for Febrava Rio",
-   "body": "Fair preview: Gree with G-Diamond Auto Inverter and 1-way cassette; Johnson Controls with York air-to-water heat pump and Metasys 16.0; Elgin with 18–44 HP vertical UV condensing unit; Friven with a Copeland compressor partnership; Armacell with ArmaFlex insulation."
+   "title": "AHR Expo Mexico 2026 (Oct 29–31): Mexican HVACR sector tops MXN 183 billion",
+   "body": "30th edition in Guadalajara with 440+ exhibitors. The sector grows about 7% a year (target up to 12% by 2030), exports over US$10B of air conditioning and is focused on data centers and liquid cooling."
   },
   "es": {
-   "title": "Gree, Johnson Controls, Elgin y Armacell preparan lanzamientos para Febrava Rio",
-   "body": "Avance de la feria: Gree con G-Diamond Auto Inverter y cassette 1 vía; Johnson Controls con bomba de calor aire-agua York y Metasys 16.0; Elgin con condensadora vertical UV de 18–44 HP; Friven con alianza Copeland en compresores; Armacell con aislamiento ArmaFlex."
+   "title": "AHR Expo México 2026 (29–31/10): sector HVACR mexicano supera 183 mil mdp",
+   "body": "Edición 30 en Guadalajara con más de 440 expositores. El sector crece cerca de 7% anual (meta de hasta 12% a 2030), exporta más de US$ 10 mil M en aire acondicionado y se enfoca en centros de datos y refrigeración líquida."
   },
-  "source": "Engenharia & Arquitetura",
-  "url": "https://www.engenhariaearquitetura.com.br/2026/09/em-sua-primeira-edicao-febrava-rio-reune-algumas-das-principais-marcas"
+  "source": "MexicoIndustry",
+  "url": "https://mexicoindustry.com/noticia/ahr-expo-mexico-2026-sector-hvacr-se-consolida-como-motor-estrategico-ante-el-auge-de-los-centros-de-datos"
  }
 ];
 
-const i18n={pt:{sub:'Principais notícias do mercado de climatização e refrigeração na América Latina',meta:'Semana de 2–6 de novembro de 2026 · Atualizado em: 03/11/2026',all:'Todas',event:'🎪 Feiras & Eventos',market:'📈 Mercado',reg:'📋 Regulação',brand:'🏭 Fabricantes',showing:'Exibindo',news:'notícias',labels:{event:'Feira/Evento',market:'Mercado',reg:'Regulação',brand:'Fabricante'},periods:{week:'📅 Semana Passada',month:'🗓️ Este Mês',lastmonth:'📆 Mês Passado',context:'⚠️ Conteúdo Relevante (Data Não Confirmada)'},dateUnknown:'⚠️ Data não confirmada',source:'Fonte',readMore:'Leia mais →'},en:{sub:'Top news from the HVACR market in Latin America',meta:'Week of November 2–6, 2026 · Updated: 11/03/2026',all:'All',event:'🎪 Trade Shows',market:'📈 Market',reg:'📋 Regulation',brand:'🏭 Manufacturers',showing:'Showing',news:'news items',labels:{event:'Event',market:'Market',reg:'Regulation',brand:'Manufacturer'},periods:{week:'📅 Last Week',month:'🗓️ This Month',lastmonth:'📆 Last Month',context:'⚠️ Relevant Content (Date Not Confirmed)'},dateUnknown:'⚠️ Date not confirmed',source:'Source',readMore:'Read more →'},es:{sub:'Principales noticias del mercado HVACR en América Latina',meta:'Semana del 2 al 6 de noviembre de 2026 · Actualizado: 03/11/2026',all:'Todas',event:'🎪 Ferias & Eventos',market:'📈 Mercado',reg:'📋 Regulación',brand:'🏭 Fabricantes',showing:'Mostrando',news:'noticias',labels:{event:'Feria/Evento',market:'Mercado',reg:'Regulación',brand:'Fabricante'},periods:{week:'📅 Semana Pasada',month:'🗓️ Este Mes',lastmonth:'📆 Mes Pasado',context:'⚠️ Contenido Relevante (Fecha No Confirmada)'},dateUnknown:'⚠️ Fecha no confirmada',source:'Fuente',readMore:'Leer más →'}};
+const i18n={pt:{sub:'Principais notícias do mercado de climatização e refrigeração na América Latina',meta:'Semana de 16–20 de novembro de 2026 · Atualizado em: 16/11/2026',all:'Todas',event:'🎪 Feiras & Eventos',market:'📈 Mercado',reg:'📋 Regulação',brand:'🏭 Fabricantes',showing:'Exibindo',news:'notícias',labels:{event:'Feira/Evento',market:'Mercado',reg:'Regulação',brand:'Fabricante'},periods:{week:'📅 Semana Passada',month:'🗓️ Este Mês',lastmonth:'📆 Mês Passado',context:'⚠️ Conteúdo Relevante (Data Não Confirmada)'},dateUnknown:'⚠️ Data não confirmada',source:'Fonte',readMore:'Leia mais →'},en:{sub:'Top news from the HVACR market in Latin America',meta:'Week of November 16–20, 2026 · Updated: 11/16/2026',all:'All',event:'🎪 Trade Shows',market:'📈 Market',reg:'📋 Regulation',brand:'🏭 Manufacturers',showing:'Showing',news:'news items',labels:{event:'Event',market:'Market',reg:'Regulation',brand:'Manufacturer'},periods:{week:'📅 Last Week',month:'🗓️ This Month',lastmonth:'📆 Last Month',context:'⚠️ Relevant Content (Date Not Confirmed)'},dateUnknown:'⚠️ Date not confirmed',source:'Source',readMore:'Read more →'},es:{sub:'Principales noticias del mercado HVACR en América Latina',meta:'Semana del 16 al 20 de noviembre de 2026 · Actualizado: 16/11/2026',all:'Todas',event:'🎪 Ferias & Eventos',market:'📈 Mercado',reg:'📋 Regulación',brand:'🏭 Fabricantes',showing:'Mostrando',news:'noticias',labels:{event:'Feria/Evento',market:'Mercado',reg:'Regulación',brand:'Fabricante'},periods:{week:'📅 Semana Pasada',month:'🗓️ Este Mes',lastmonth:'📆 Mes Pasado',context:'⚠️ Contenido Relevante (Fecha No Confirmada)'},dateUnknown:'⚠️ Fecha no confirmada',source:'Fuente',readMore:'Leer más →'}};
 const periodOrder=['week','month','lastmonth','context'];
 let currentLang='pt',activeFilter='all';
 function setLang(l){currentLang=l;document.querySelectorAll('.lang-btn').forEach(b=>b.classList.toggle('active',b.textContent===l.toUpperCase()));const t=i18n[l];document.getElementById('header-sub').textContent=t.sub;document.getElementById('header-meta').textContent=t.meta;document.getElementById('btn-all').textContent=t.all;document.getElementById('btn-event').textContent=t.event;document.getElementById('btn-market').textContent=t.market;document.getElementById('btn-reg').textContent=t.reg;document.getElementById('btn-brand').textContent=t.brand;renderGrid()}
@@ -234,4 +254,3 @@ setLang('pt');
 </script>
 </body>
 </html>
-
